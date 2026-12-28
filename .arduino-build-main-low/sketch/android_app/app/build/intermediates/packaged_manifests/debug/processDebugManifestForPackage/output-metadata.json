@@ -1,0 +1,21 @@
+#line 1 "C:\\Users\\mryog\\Downloads\\AgriDose_Complete_V11\\android_app\\app\\build\\intermediates\\packaged_manifests\\debug\\processDebugManifestForPackage\\output-metadata.json"
+{
+  "version": 3,
+  "artifactType": {
+    "type": "PACKAGED_MANIFESTS",
+    "kind": "Directory"
+  },
+  "applicationId": "com.agridose.app",
+  "variantName": "debug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 1,
+      "versionName": "1.0",
+      "outputFile": "AndroidManifest.xml"
+    }
+  ],
+  "elementType": "File"
+}

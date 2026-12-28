@@ -1,0 +1,20 @@
+#line 1 "C:\\Users\\mryog\\Downloads\\AgriDose_Complete_V11\\android_app\\app\\build\\intermediates\\merged_res_blame_folder\\debug\\mergeDebugResources\\out\\multi-v2\\values-v23.json"
+{
+    "logs": [
+        {
+            "outputFile": "com.agridose.app-mergeDebugResources-58:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\mryog\\.gradle\\caches\\9.6.0\\transforms\\82820de1e551f97d76c7fdb089a29f90\\transformed\\work-runtime-2.10.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

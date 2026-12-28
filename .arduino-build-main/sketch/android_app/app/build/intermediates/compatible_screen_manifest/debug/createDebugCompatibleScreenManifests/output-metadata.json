@@ -1,0 +1,11 @@
+#line 1 "C:\\Users\\mryog\\Downloads\\AgriDose_Complete_V11\\android_app\\app\\build\\intermediates\\compatible_screen_manifest\\debug\\createDebugCompatibleScreenManifests\\output-metadata.json"
+{
+  "version": 3,
+  "artifactType": {
+    "type": "COMPATIBLE_SCREEN_MANIFEST",
+    "kind": "Directory"
+  },
+  "applicationId": "com.agridose.app",
+  "variantName": "debug",
+  "elements": []
+}

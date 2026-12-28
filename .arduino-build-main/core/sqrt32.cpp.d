@@ -1,0 +1,7 @@
+C:\Users\mryog\Downloads\AgriDose_Complete_V11\.arduino-build-main\core\sqrt32.cpp.o: \
+ C:\Users\mryog\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\3.1.2\cores\esp8266\sqrt32.cpp \
+ C:\Users\mryog\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\3.1.2\cores\esp8266\CommonHFile.h \
+ C:\Users\mryog\Downloads\AgriDose_Complete_V11\.arduino-build-main\core\AgriDose_Complete_V11.ino.globals.h \
+ C:\Users\mryog\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\3.1.2\cores\esp8266/coredecls.h \
+ C:\Users\mryog\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\3.1.2\cores\esp8266/core_esp8266_features.h \
+ C:\Users\mryog\AppData\Local\Arduino15\packages\esp8266\hardware\esp8266\3.1.2\cores\esp8266/cont.h
